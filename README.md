@@ -53,3 +53,7 @@ for the make.fun crypto week-02 contest ($250, paid-50, MPPM gamma=10).
 ## License
 
 MIT.
+
+[![make.fun](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/melatim80186/makefun-predicted-crypto-week-02-v3/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/melatim80186/makefun-predicted-crypto-week-02-v3/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02)
